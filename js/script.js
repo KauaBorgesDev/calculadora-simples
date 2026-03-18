@@ -9,8 +9,13 @@ constructor(previousOperationText, currentOperationText) {
     this.currentOperation = "";
     }
     addDigital(digit) {
+       
+        this.currentOperation = digit;
+        this.updateScreen();
+    }
+    updateScreen() {
+        this.currentOperationText.innerText += this.currentOperation;
 }
-
 const calc = new Calculator(previousOperationText, currentOperationText);
 
 buttons.forEach((btn) => {
@@ -18,9 +23,9 @@ buttons.forEach((btn) => {
         const value = e.target.innerText;
 
         if(+value >=0 || value === ".") {
-            console.log(value)
+            console.addDigit(value);
            }   else {
-            console.log("Op: " + value)
+            console.log("Op: " + value);
            }
 
     });
