@@ -11,4 +11,14 @@ class Calculator {
 
   addDigit(digit) {
     console.log(digit);
-   
+
+
+    if (digit === "." && this.currentOperationText.innerText.includes(".")) {
+      return;
+    }
+
+    this.currentOperation = digit;
+    this.updateScreen();
+  }
+
+ 
