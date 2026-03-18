@@ -21,4 +21,5 @@ class Calculator {
     this.updateScreen();
   }
 
- 
+  processOperation(operation) {
+  
